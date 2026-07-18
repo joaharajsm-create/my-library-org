@@ -11,15 +11,13 @@ print("Library Book List:", books)
 
 # PART 2 - LIST OPERATIONS
 
-print("
-Total Books:", len(books))
+print("Total Books:", len(books))
 print("First Book:", books[0])
 print("Last Book:", books[-1])
 print("First Three Books:", books[:3])
 
 books.append("Diary of a Wimpy Kid")
-print("
-After Adding a Book:", books)
+print("After Adding a Book:", books)
 
 books.remove("The Jungle Book")
 print("After Removing a Book:", books)
@@ -39,8 +37,7 @@ librarian = {
     "experience": 5
 }
 
-print("
-Librarian Profile:", librarian)
+print("Librarian Profile:", librarian)
 
 
 # PART 4 - DICTIONARY OPERATIONS
@@ -66,20 +63,15 @@ book_names = ["Matilda", "Wonder", "Harry Potter", "Charlotte's Web", "Diary of 
 
 book_directory = dict(zip(book_ids, book_names))
 
-print("
-Book Directory:", book_directory)
+print("Book Directory:", book_directory)
 
 
 # FINAL SUMMARY
 
-print("
-================================")
+print("================================")
 print("LIBRARY ORGANISER SUMMARY")
 print("================================")
 print("Available Books:", books)
 print("Librarian Details:", librarian)
 print("Book ID Directory:", book_directory)
 print("================================")
-
-
-
